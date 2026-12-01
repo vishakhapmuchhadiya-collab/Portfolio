@@ -878,6 +878,35 @@ footer{padding:2rem 1.5rem!important}}
  .nav-links li:nth-child(2){display:none}
 }
 </style>
+<style id="navy-editorial-footer">
+.site-footer{position:relative;isolation:isolate;overflow:hidden;margin:0 18px 18px!important;padding:0!important;max-width:none!important;border-radius:28px!important;background:#061737!important;color:#f2f6ff!important;border:1px solid rgba(153,181,224,.16)}
+.site-footer:before{content:"";position:absolute;inset:0;z-index:-2;background:radial-gradient(ellipse at 16% 0%,rgba(50,104,178,.22),transparent 42%),linear-gradient(135deg,#061737 0%,#071c42 58%,#061633 100%)}
+.footer-gridline{position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.23;background-image:linear-gradient(rgba(160,190,230,.14) 1px,transparent 1px),linear-gradient(90deg,rgba(160,190,230,.14) 1px,transparent 1px);background-size:92px 86px;mask-image:linear-gradient(to bottom,transparent 2%,#000 38%,#000 100%)}
+.footer-main{position:relative;display:grid;grid-template-columns:minmax(240px,1.4fr) repeat(3,minmax(130px,.8fr));gap:clamp(2rem,4vw,4.5rem);max-width:1240px;margin:0 auto;padding:4.3rem 4rem 3.5rem}
+.footer-brand{max-width:340px}
+.footer-logo{display:inline-block;color:#fff!important;text-decoration:none;font-family:Inter,sans-serif;font-size:2.15rem;font-weight:800;letter-spacing:-.065em;line-height:1.1}
+.footer-logo span{color:#69b7ed}
+.footer-role{font-size:.93rem;color:#b9c8df;margin:.65rem 0 1rem;font-weight:600;letter-spacing:.015em}
+.footer-description{max-width:320px;font-size:.98rem;line-height:1.75;color:#aebed7}
+.footer-social{display:flex;align-items:center;gap:.7rem;margin-top:1.45rem}
+.footer-social-link{width:40px;height:40px;display:inline-flex;align-items:center;justify-content:center;border:1px solid rgba(223,235,255,.27);border-radius:50%;color:#eef5ff;background:rgba(255,255,255,.07);transition:background .2s,border-color .2s,transform .2s,color .2s;text-decoration:none}
+.footer-social-link svg{width:18px;height:18px;display:block}
+.footer-social-link:hover,.footer-social-link:focus-visible{background:#3284c7;border-color:#3284c7;color:#fff;transform:translateY(-3px)}
+.footer-social-link.is-pending{opacity:.65;cursor:default;border-style:dashed}
+.footer-social-note{margin-top:.85rem;font-size:.82rem;color:#91a5c5}
+.footer-column{display:flex;flex-direction:column;align-items:flex-start;gap:.85rem}
+.footer-column h3{margin:0 0 .35rem;font-family:Inter,sans-serif;font-size:.8rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#91a9cb}
+.footer-column a,.footer-pending-link{font-size:.94rem;line-height:1.45;color:#e1eafa;text-decoration:none;transition:color .2s}
+.footer-column a:hover,.footer-column a:focus-visible{color:#76c5fa}
+.footer-pending-link{color:#8fa3c1;font-size:.86rem}
+.footer-bottom{position:relative;display:flex;align-items:center;justify-content:space-between;gap:1.2rem;max-width:1120px;min-height:76px;margin:0 auto;padding:1.2rem 1.7rem;background:rgba(58,82,128,.28);border:1px solid rgba(174,197,231,.12);border-bottom:0;border-radius:22px 22px 0 0;color:#91a4c2;font-size:.86rem}
+.footer-bottom-links{display:flex;gap:1.6rem}
+.footer-bottom a{color:#e5edfb;text-decoration:none}
+.footer-bottom a:hover{color:#79c8fa}
+.site-footer a:focus-visible{outline:3px solid #8bd0ff;outline-offset:3px;border-radius:6px}
+@media(max-width:900px){.footer-main{grid-template-columns:repeat(2,minmax(0,1fr));padding:3.3rem 2rem;gap:2.5rem}.footer-brand{grid-column:1/-1;max-width:500px}.footer-bottom{margin:0 1.2rem}}
+@media(max-width:560px){.site-footer{margin:0 8px 8px!important;border-radius:20px!important}.footer-main{grid-template-columns:1fr 1fr;padding:2.7rem 1.35rem 2.3rem;gap:2rem 1.3rem}.footer-brand{grid-column:1/-1}.footer-column h3{font-size:.73rem}.footer-column a{font-size:.89rem}.footer-bottom{margin:0 .8rem;align-items:flex-start;flex-direction:column;padding:1.2rem 1rem;font-size:.8rem}.footer-bottom-links{gap:1.1rem}}
+</style>
 </head>
 <body>
 
@@ -1365,18 +1394,65 @@ footer{padding:2rem 1.5rem!important}}
 </section>
 
 <!-- FOOTER -->
-<footer>
-  <a href="#" class="logo">Vishakha Muchhadiya<span>.</span></a>
-  <div class="footer-links">
-    <a href="#about">About</a>
-    <a href="#work">Work</a>
-    <a href="#case-studies">Case Studies</a>
-    <a href="#artwork">Artwork</a>
-    <a href="#hobbies">Personal</a>
-    <a href="#faq">FAQs</a>
-    <a href="#contact">Contact</a>
+<footer class="site-footer" id="site-footer">
+  <div class="footer-gridline" aria-hidden="true"></div>
+  <div class="footer-main">
+    <div class="footer-brand">
+      <a href="#home" class="footer-logo">Vishakha<span>.</span></a>
+      <p class="footer-role">SEO Executive · Content Strategist</p>
+      <p class="footer-description">I work at the intersection of SEO, content, and creativity. I enjoy making complex topics clear, useful, and easy to discover.</p>
+      <div class="footer-social" aria-label="Social media profiles">
+        <a class="footer-social-link" href="https://in.linkedin.com/in/vishakha-muchhadiya-12436b313" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.55V9h3.57v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>
+        </a>
+        <a class="footer-social-link" href="https://www.facebook.com/Vishakha.Muchhadiya" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07c0 6.02 4.39 11 10.13 11.85v-8.38H7.08v-3.47h3.05V9.43c0-3.02 1.79-4.7 4.53-4.7 1.31 0 2.69.24 2.69.24v2.97h-1.51c-1.49 0-1.96.93-1.96 1.89v2.25h3.33l-.53 3.47h-2.8v8.38C19.61 23.07 24 18.09 24 12.07Z"/></svg>
+        </a>
+        <span class="footer-social-link is-pending" aria-label="Instagram profile link pending" title="Instagram profile link will be added when supplied">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.6" cy="6.7" r="1.2" fill="currentColor"/></svg>
+        </span>
+        <a class="footer-social-link" href="https://www.youtube.com/@TheWishBook_03" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1C24 15.9 24 12 24 12s0-3.9-.5-5.8ZM9.6 15.6V8.4l6.3 3.6-6.3 3.6Z"/></svg>
+        </a>
+      </div>
+      <p class="footer-social-note">Connect with me and follow my creative work.</p>
+    </div>
+
+    <div class="footer-column">
+      <h3>Explore</h3>
+      <a href="#about">About Me</a>
+      <a href="#search-approach">My Search Approach</a>
+      <a href="#services">Services</a>
+      <a href="#work">SEO Portfolio</a>
+      <a href="#case-studies">Case Studies</a>
+      <a href="#faq">FAQs</a>
+    </div>
+
+    <div class="footer-column">
+      <h3>Creative Corner</h3>
+      <a href="#artwork">My Artwork</a>
+      <a href="#hobbies">Writing & Published Pieces</a>
+      <a href="#hobbies">Drawing & Sketching</a>
+      <a href="#personal-note">A Note From Me</a>
+    </div>
+
+    <div class="footer-column">
+      <h3>Get in Touch</h3>
+      <a href="mailto:vishakhapmuchhadiya@gmail.com">Email Me</a>
+      <a href="https://in.linkedin.com/in/vishakha-muchhadiya-12436b313" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="https://www.facebook.com/Vishakha.Muchhadiya" target="_blank" rel="noopener noreferrer">Facebook</a>
+      <a href="https://www.youtube.com/@TheWishBook_03" target="_blank" rel="noopener noreferrer">YouTube</a>
+      <span class="footer-pending-link" title="Instagram profile URL not supplied yet">Instagram · link coming soon</span>
+    </div>
   </div>
-  <p>© 2026 Vishakha Muchhadiya. All rights reserved.</p>
+
+  <div class="footer-bottom">
+    <span>© 2026 Vishakha Muchhadiya. All rights reserved.</span>
+    <div class="footer-bottom-links">
+      <a href="#home">Back to top ↑</a>
+      <a href="#contact">Let's connect</a>
+    </div>
+  </div>
 </footer>
 
 <script>
