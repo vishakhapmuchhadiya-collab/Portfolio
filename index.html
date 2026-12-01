@@ -747,6 +747,18 @@ footer{padding:2rem 1.5rem!important}}
 .achieve-grid{grid-template-columns:1fr 1fr!important}.achieve-box{padding:1.5rem .8rem!important}.case-header h3{font-size:1.1rem!important}.footer-links{flex-wrap:wrap;justify-content:center}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}.fade-up{opacity:1!important;transform:none!important}}
 </style>
+<style id="hero-centered-override">
+.hero{grid-template-columns:1fr!important;justify-items:center!important;text-align:center!important;gap:2rem!important;padding:8.5rem 2rem 4rem!important}
+.hero-text{width:min(100%,900px)!important;padding:0!important;text-align:center!important}
+.hero-tag{justify-content:center!important}.hero-tag:before{display:none!important}
+.hero h1{max-width:920px!important;margin:0 auto 1.5rem!important}
+.hero-sub{max-width:720px!important;margin:0 auto 2rem!important;font-size:1.12rem!important;line-height:1.85!important}
+.hero-actions{justify-content:center!important}.hero-right{width:min(100%,620px)!important;align-items:center!important;margin:0 auto!important}
+.hero-portrait{width:min(100%,360px)!important;height:390px!important}
+.hero-stats{width:min(100%,620px)!important;grid-template-columns:repeat(4,minmax(0,1fr))!important}
+@media(max-width:900px){.hero{padding:7rem 1.5rem 3rem!important}.hero-right{align-items:center!important}.hero-stats{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@media(max-width:520px){.hero h1{font-size:clamp(2.25rem,10vw,3.2rem)!important}.hero-sub{font-size:1rem!important}}
+</style>
 </head>
 <body>
 
@@ -766,9 +778,9 @@ footer{padding:2rem 1.5rem!important}}
 <!-- HERO -->
 <section class="hero" id="home">
   <div class="hero-text">
-    <div class="hero-tag">SEO Executive · Content Strategist</div>
-    <h1>Turning search intent into <em>organic growth.</em></h1>
-    <p class="hero-sub">I combine keyword research, SEO content, and on-page optimization to help businesses improve search visibility and reach the right audience. I work across B2B SaaS, retail, and technology.</p>
+    <div class="hero-tag">SEO EXECUTIVE · CONTENT STRATEGIST</div>
+    <h1>Helping businesses get found, <em>understood, and chosen.</em></h1>
+    <p class="hero-sub">I plan SEO content, research search intent, and optimize web pages so businesses can improve organic visibility and give their audiences useful answers.</p>
     <div class="hero-actions">
       <a href="#work" class="btn-primary">View My Work</a>
       <a href="#contact" class="btn-outline">Let's Talk</a>
@@ -902,25 +914,24 @@ footer{padding:2rem 1.5rem!important}}
   </div>
 </section>
 
-<!-- TOOLS -->
 <section class="tools" id="tools">
   <div class="section-label fade-up">Toolkit</div>
-  <div class="section-title fade-up">The tools I actually use,<br><em>not just list.</em></div>
-  <div class="tools-grid fade-up">
-    <div class="tool-pill"><span class="tool-dot"></span>Ahrefs</div>
-    <div class="tool-pill"><span class="tool-dot"></span>SEMrush</div>
-    <div class="tool-pill"><span class="tool-dot"></span>Google Search Console</div>
-    <div class="tool-pill"><span class="tool-dot"></span>Google Analytics 4</div>
-    <div class="tool-pill"><span class="tool-dot"></span>Looker Studio</div>
-    <div class="tool-pill"><span class="tool-dot"></span>WordPress</div>
-    <div class="tool-pill"><span class="tool-dot"></span>Grammarly</div>
-    <div class="tool-pill"><span class="tool-dot"></span>Canva</div>
-    <div class="tool-pill"><span class="tool-dot"></span>Figma</div>
-    <div class="tool-pill"><span class="tool-dot"></span>Facebook Ads Manager</div>
-    <div class="tool-pill"><span class="tool-dot"></span>Microsoft Clarity</div>
-    <div class="tool-pill"><span class="tool-dot"></span>Notion</div>
-    <div class="tool-pill"><span class="tool-dot"></span>HubSpot</div>
-
+  <h2 class="section-title fade-up">The tools I use to plan, optimize<br><em>and measure organic growth.</em></h2>
+  <p class="tools-intro fade-up">A practical toolkit for keyword research, content optimization, website analytics, publishing, and collaboration.</p>
+  <div class="tools-grid fade-up" aria-label="SEO, analytics, content and marketing tools">
+    <div class="tool-pill" style="--brand:#F59D24" title="Ahrefs"><img src="https://cdn.simpleicons.org/ahrefs/27384A" alt="" loading="lazy"><span>Ahrefs</span></div>
+    <div class="tool-pill" style="--brand:#FF642D" title="SEMrush"><img src="https://cdn.simpleicons.org/semrush/27384A" alt="" loading="lazy"><span>SEMrush</span></div>
+    <div class="tool-pill" style="--brand:#4285F4" title="Google Search Console"><img src="https://cdn.simpleicons.org/google/27384A" alt="" loading="lazy"><span>Google Search Console</span></div>
+    <div class="tool-pill" style="--brand:#E37400" title="Google Analytics 4"><img src="https://cdn.simpleicons.org/googleanalytics/27384A" alt="" loading="lazy"><span>Google Analytics 4</span></div>
+    <div class="tool-pill" style="--brand:#4285F4" title="Looker Studio"><img src="https://cdn.simpleicons.org/looker/27384A" alt="" loading="lazy"><span>Looker Studio</span></div>
+    <div class="tool-pill" style="--brand:#21759B" title="WordPress"><img src="https://cdn.simpleicons.org/wordpress/27384A" alt="" loading="lazy"><span>WordPress</span></div>
+    <div class="tool-pill" style="--brand:#15C39A" title="Grammarly"><img src="https://cdn.simpleicons.org/grammarly/27384A" alt="" loading="lazy"><span>Grammarly</span></div>
+    <div class="tool-pill" style="--brand:#00C4CC" title="Canva"><img src="https://cdn.simpleicons.org/canva/27384A" alt="" loading="lazy"><span>Canva</span></div>
+    <div class="tool-pill" style="--brand:#F24E1E" title="Figma"><img src="https://cdn.simpleicons.org/figma/27384A" alt="" loading="lazy"><span>Figma</span></div>
+    <div class="tool-pill" style="--brand:#0866FF" title="Facebook Ads Manager"><img src="https://cdn.simpleicons.org/facebook/27384A" alt="" loading="lazy"><span>Facebook Ads Manager</span></div>
+    <div class="tool-pill" style="--brand:#5B5CE2" title="Microsoft Clarity"><img src="https://cdn.simpleicons.org/microsoft/27384A" alt="" loading="lazy"><span>Microsoft Clarity</span></div>
+    <div class="tool-pill" style="--brand:#000000" title="Notion"><img src="https://cdn.simpleicons.org/notion/27384A" alt="" loading="lazy"><span>Notion</span></div>
+    <div class="tool-pill" style="--brand:#FF7A59" title="HubSpot"><img src="https://cdn.simpleicons.org/hubspot/27384A" alt="" loading="lazy"><span>HubSpot</span></div>
   </div>
 </section>
 
