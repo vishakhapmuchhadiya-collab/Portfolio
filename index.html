@@ -1058,6 +1058,48 @@ html{scroll-padding-top:100px}
 @media(max-width:900px){#about.about-navy{padding:4.8rem 1.6rem!important}#about.about-navy .about-grid{grid-template-columns:1fr!important;gap:2.4rem!important}#about.about-navy .about-left{max-width:700px}#about.about-navy .about-quote{max-width:560px}#about.about-navy .about-body{max-width:760px}}
 @media(max-width:560px){#about.about-navy{padding:3.8rem 1.15rem!important}#about.about-navy .about-grid{gap:1.8rem!important}#about.about-navy .about-left .section-title{font-size:2.35rem!important;margin-bottom:1.15rem!important}#about.about-navy .about-quote{margin-bottom:1.6rem!important;font-size:1.12rem!important}#about.about-navy .about-body p{font-size:1rem!important;line-height:1.8!important;margin-bottom:1rem!important}#about.about-navy .industry-tag{font-size:.65rem!important;padding:.38rem .7rem!important}}
 </style>
+<style id="separate-light-inymbus-cta">
+/* Independent CTA section under the uninterrupted navy Projects section. */
+.more-resources-section{
+  display:block!important;width:100%;max-width:none!important;margin:0!important;
+  padding:3.3rem max(4vw,24px)!important;background:#fff!important;
+}
+.more-resources-section .more-resources-banner{
+  display:flex!important;align-items:center!important;justify-content:space-between!important;
+  gap:2rem!important;width:100%;max-width:1120px;margin:0 auto!important;
+  padding:2.2rem 2.4rem!important;border:1px solid #d5e2e6!important;border-radius:20px!important;
+  background:linear-gradient(135deg,#ecf4f3 0%,#e5eef0 58%,#dce7eb 100%)!important;
+  color:#172b3d!important;box-shadow:0 5px 18px rgba(16,54,82,.045)!important;
+  transition:box-shadow .25s ease,border-color .25s ease!important;
+}
+.more-resources-section .more-resources-banner:after{
+  border-color:rgba(72,139,184,.12)!important;
+  box-shadow:0 0 0 34px rgba(72,139,184,.035),0 0 0 68px rgba(72,139,184,.022)!important;
+}
+.more-resources-section .more-resources-banner:hover{
+  border-color:rgba(50,132,199,.42)!important;
+  box-shadow:0 16px 38px rgba(42,126,190,.20),0 4px 12px rgba(42,126,190,.08)!important;
+}
+.more-resources-section .more-resources-copy h3{color:#102b45!important}
+.more-resources-section .more-resources-eyebrow{color:#367ca8!important}
+.more-resources-section .more-resources-copy p{color:#4d6577!important}
+.more-resources-section .more-resources-links a{
+  border-color:#b9ced8!important;background:rgba(255,255,255,.55)!important;color:#163a57!important;
+}
+.more-resources-section .more-resources-links a:hover,
+.more-resources-section .more-resources-links a:focus-visible{
+  border-color:#3284c7!important;background:#fff!important;color:#1768ad!important;
+  box-shadow:0 7px 17px rgba(50,132,199,.16)!important;
+}
+@media(max-width:720px){
+  .more-resources-section{padding:2.3rem 1.1rem!important}
+  .more-resources-section .more-resources-banner{
+    align-items:flex-start!important;flex-direction:column!important;padding:1.6rem 1.3rem!important;
+    gap:1.3rem!important;border-radius:16px!important;
+  }
+  .more-resources-section .more-resources-links{width:100%;max-width:none}
+}
+</style>
 </head>
 <body>
 
@@ -1270,6 +1312,10 @@ html{scroll-padding-top:100px}
     </a>
   </div>
 
+
+</section>
+
+<section class="more-resources-section" aria-label="Additional iNymbus articles">
   <aside class="more-resources-banner" aria-label="More iNymbus writing samples">
     <div class="more-resources-copy">
       <span class="more-resources-eyebrow">MORE FROM INYMBUS</span>
@@ -1284,6 +1330,7 @@ html{scroll-padding-top:100px}
     </div>
   </aside>
 </section>
+
 
 <!-- CASE STUDIES -->
 <section class="case-studies" id="case-studies">
