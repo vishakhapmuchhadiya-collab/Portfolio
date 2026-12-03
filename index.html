@@ -1703,10 +1703,10 @@ nav.site-nav{background:rgba(255,255,255,.84)!important;border-bottom:1px solid 
       <h2 class="section-title">SEO Content Portfolio</h2>
     </div>
     <div class="portfolio-tabs" role="group" aria-label="Filter SEO portfolio projects">
-      <button class="tab-btn active" type="button" aria-pressed="true" onclick="filterWork('all', this)">All Projects <span>06</span></button>
-      <button class="tab-btn" type="button" aria-pressed="false" onclick="filterWork('finance', this)">SaaS &amp; Finance <span>02</span></button>
-      <button class="tab-btn" type="button" aria-pressed="false" onclick="filterWork('tech', this)">Technology <span>02</span></button>
-      <button class="tab-btn" type="button" aria-pressed="false" onclick="filterWork('retail', this)">Retail &amp; CPG <span>02</span></button>
+      <button class="tab-btn active" type="button" aria-pressed="true" data-filter-label="All Projects" aria-label="Show all six SEO projects" onclick="filterWork('all', this)">All Projects <span>06</span></button>
+      <button class="tab-btn" type="button" aria-pressed="false" data-filter-label="SaaS &amp; Finance" aria-label="Show two SaaS and finance projects" onclick="filterWork('finance', this)">SaaS &amp; Finance <span>02</span></button>
+      <button class="tab-btn" type="button" aria-pressed="false" data-filter-label="Technology" aria-label="Show two technology projects" onclick="filterWork('tech', this)">Technology <span>02</span></button>
+      <button class="tab-btn" type="button" aria-pressed="false" data-filter-label="Retail &amp; CPG" aria-label="Show two retail and CPG projects" onclick="filterWork('retail', this)">Retail &amp; CPG <span>02</span></button>
     </div>
   </div>
 
@@ -2115,7 +2115,7 @@ nav.site-nav{background:rgba(255,255,255,.84)!important;border-bottom:1px solid 
     if (status) {
       status.textContent = category === 'all'
         ? 'Showing all ' + visibleCount + ' projects'
-        : 'Showing ' + visibleCount + ' ' + button.textContent.trim().replace(/\\s+\\d+$/, '') + ' projects';
+        : 'Showing ' + visibleCount + ' ' + (button.dataset.filterLabel || button.textContent.trim()) + ' projects';
     }
   }
 
