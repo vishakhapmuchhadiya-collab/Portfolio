@@ -1491,6 +1491,15 @@ nav.site-nav{background:rgba(255,255,255,.84)!important;border-bottom:1px solid 
 #work .tab-btn{cursor:pointer}
 #work .tab-btn:focus-visible{outline:3px solid #8fcaf4!important;outline-offset:3px!important}
 </style>
+<style id="minimal-brand-logo-hover">
+#tools .tool-pill{min-height:62px!important;padding:.85rem 1.2rem!important;gap:.7rem!important;border:1px solid #e1eaf2!important;border-radius:19px!important;background:#fff!important;color:#27384a!important;box-shadow:0 2px 8px rgba(18,48,78,.025)!important;transform:none!important;transition:background-color .18s ease,border-color .18s ease,box-shadow .18s ease!important}
+#tools .tool-pill img{width:25px!important;height:25px!important;flex:0 0 25px!important;object-fit:contain!important;filter:none!important;opacity:1!important;visibility:visible!important;transform:none!important;transition:none!important}
+#tools .tool-pill:hover,#tools .tool-pill:focus-visible{background:#f8fbfe!important;border-color:#a9cce5!important;color:#213f5b!important;box-shadow:0 7px 17px rgba(50,132,199,.12)!important;transform:none!important}
+#tools .tool-pill:hover img,#tools .tool-pill:focus-visible img{filter:none!important;opacity:1!important;visibility:visible!important;transform:none!important}
+#tools .tool-pill .tool-fallback,#tools .tool-pill:hover .tool-fallback,#tools .tool-pill:focus-visible .tool-fallback{filter:none!important;transform:none!important;background:var(--brand)!important;color:#fff!important}
+@media(max-width:640px){#tools .tool-pill{min-height:56px!important;padding:.72rem .9rem!important;border-radius:16px!important}#tools .tool-pill img{width:22px!important;height:22px!important;flex-basis:22px!important}}
+@media(prefers-reduced-motion:reduce){#tools .tool-pill{transition:none!important}}
+</style>
 </head>
 <body>
 
@@ -1680,18 +1689,18 @@ nav.site-nav{background:rgba(255,255,255,.84)!important;border-bottom:1px solid 
   <p class="tools-intro fade-up">A practical toolkit for keyword research, content optimization, website analytics, publishing, and collaboration.</p>
   <div class="tools-grid fade-up" aria-label="SEO, analytics, content and marketing tools">
     <div class="tool-pill" style="--brand:#F59D24" title="Ahrefs"><img src="https://www.google.com/s2/favicons?domain=ahrefs.com&sz=64" alt="" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="tool-fallback" hidden>AH</span><span>Ahrefs</span></div>
-    <div class="tool-pill" style="--brand:#FF642D" title="SEMrush"><img src="https://cdn.simpleicons.org/semrush/27384A" alt="" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="tool-fallback" hidden>S</span><span>SEMrush</span></div>
-    <div class="tool-pill" style="--brand:#4285F4" title="Google Search Console"><img src="https://cdn.simpleicons.org/googlesearchconsole/27384A" alt="" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="tool-fallback" hidden>G</span><span>Google Search Console</span></div>
-    <div class="tool-pill" style="--brand:#E37400" title="Google Analytics 4"><img src="https://cdn.simpleicons.org/googleanalytics/27384A" alt="" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="tool-fallback" hidden>GA</span><span>Google Analytics 4</span></div>
-    <div class="tool-pill" style="--brand:#4285F4" title="Looker Studio"><img src="https://cdn.simpleicons.org/looker/27384A" alt="" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="tool-fallback" hidden>L</span><span>Looker Studio</span></div>
-    <div class="tool-pill" style="--brand:#21759B" title="WordPress"><img src="https://cdn.simpleicons.org/wordpress/27384A" alt="" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="tool-fallback" hidden>W</span><span>WordPress</span></div>
-    <div class="tool-pill" style="--brand:#15C39A" title="Grammarly"><img src="https://cdn.simpleicons.org/grammarly/27384A" alt="" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="tool-fallback" hidden>G</span><span>Grammarly</span></div>
+    <div class="tool-pill" style="--brand:#FF642D" title="SEMrush"><img src="https://cdn.simpleicons.org/semrush" alt="" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="tool-fallback" hidden>S</span><span>SEMrush</span></div>
+    <div class="tool-pill" style="--brand:#4285F4" title="Google Search Console"><img src="https://cdn.simpleicons.org/googlesearchconsole" alt="" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="tool-fallback" hidden>G</span><span>Google Search Console</span></div>
+    <div class="tool-pill" style="--brand:#E37400" title="Google Analytics 4"><img src="https://cdn.simpleicons.org/googleanalytics" alt="" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="tool-fallback" hidden>GA</span><span>Google Analytics 4</span></div>
+    <div class="tool-pill" style="--brand:#4285F4" title="Looker Studio"><img src="https://cdn.simpleicons.org/looker" alt="" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="tool-fallback" hidden>L</span><span>Looker Studio</span></div>
+    <div class="tool-pill" style="--brand:#21759B" title="WordPress"><img src="https://cdn.simpleicons.org/wordpress" alt="" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="tool-fallback" hidden>W</span><span>WordPress</span></div>
+    <div class="tool-pill" style="--brand:#15C39A" title="Grammarly"><img src="https://cdn.simpleicons.org/grammarly" alt="" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="tool-fallback" hidden>G</span><span>Grammarly</span></div>
     <div class="tool-pill" style="--brand:#00C4CC" title="Canva"><img src="https://www.google.com/s2/favicons?domain=canva.com&sz=64" alt="" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="tool-fallback" hidden>C</span><span>Canva</span></div>
-    <div class="tool-pill" style="--brand:#F24E1E" title="Figma"><img src="https://cdn.simpleicons.org/figma/27384A" alt="" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="tool-fallback" hidden>F</span><span>Figma</span></div>
-    <div class="tool-pill" style="--brand:#0866FF" title="Facebook Ads Manager"><img src="https://cdn.simpleicons.org/facebook/27384A" alt="" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="tool-fallback" hidden>f</span><span>Facebook Ads Manager</span></div>
+    <div class="tool-pill" style="--brand:#F24E1E" title="Figma"><img src="https://cdn.simpleicons.org/figma" alt="" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="tool-fallback" hidden>F</span><span>Figma</span></div>
+    <div class="tool-pill" style="--brand:#0866FF" title="Facebook Ads Manager"><img src="https://cdn.simpleicons.org/facebook" alt="" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="tool-fallback" hidden>f</span><span>Facebook Ads Manager</span></div>
     <div class="tool-pill" style="--brand:#5B5CE2" title="Microsoft Clarity"><img src="https://www.google.com/s2/favicons?domain=clarity.microsoft.com&sz=64" alt="" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="tool-fallback" hidden>M</span><span>Microsoft Clarity</span></div>
-    <div class="tool-pill" style="--brand:#000000" title="Notion"><img src="https://cdn.simpleicons.org/notion/27384A" alt="" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="tool-fallback" hidden>N</span><span>Notion</span></div>
-    <div class="tool-pill" style="--brand:#FF7A59" title="HubSpot"><img src="https://cdn.simpleicons.org/hubspot/27384A" alt="" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="tool-fallback" hidden>H</span><span>HubSpot</span></div>
+    <div class="tool-pill" style="--brand:#000000" title="Notion"><img src="https://cdn.simpleicons.org/notion" alt="" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="tool-fallback" hidden>N</span><span>Notion</span></div>
+    <div class="tool-pill" style="--brand:#FF7A59" title="HubSpot"><img src="https://cdn.simpleicons.org/hubspot" alt="" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="tool-fallback" hidden>H</span><span>HubSpot</span></div>
   </div>
 </section>
 
