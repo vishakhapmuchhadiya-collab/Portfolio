@@ -1481,6 +1481,16 @@ nav.site-nav{background:rgba(255,255,255,.84)!important;border-bottom:1px solid 
   .workflow-card:hover{transform:none!important}
 }
 </style>
+<style id="portfolio-filter-functional-fix">
+#workGrid .work-card[hidden]{display:none!important}
+#work .work-filter-status{
+  max-width:1120px;margin:1rem auto 0!important;
+  color:#a9bfd9!important;font-size:.78rem!important;
+  line-height:1.5;text-align:center;min-height:1.3em;
+}
+#work .tab-btn{cursor:pointer}
+#work .tab-btn:focus-visible{outline:3px solid #8fcaf4!important;outline-offset:3px!important}
+</style>
 </head>
 <body>
 
@@ -1694,44 +1704,45 @@ nav.site-nav{background:rgba(255,255,255,.84)!important;border-bottom:1px solid 
     </div>
     <div class="portfolio-tabs" role="group" aria-label="Filter SEO portfolio projects">
       <button class="tab-btn active" type="button" aria-pressed="true" onclick="filterWork('all', this)">All Projects <span>06</span></button>
-      <button class="tab-btn" type="button" aria-pressed="false" onclick="filterWork('saas', this)">SaaS &amp; FinTech <span>03</span></button>
+      <button class="tab-btn" type="button" aria-pressed="false" onclick="filterWork('finance', this)">SaaS &amp; Finance <span>02</span></button>
       <button class="tab-btn" type="button" aria-pressed="false" onclick="filterWork('tech', this)">Technology <span>02</span></button>
-      <button class="tab-btn" type="button" aria-pressed="false" onclick="filterWork('retail', this)">Retail <span>01</span></button>
+      <button class="tab-btn" type="button" aria-pressed="false" onclick="filterWork('retail', this)">Retail &amp; CPG <span>02</span></button>
     </div>
   </div>
 
   <div class="featured-grid fade-up" id="workGrid">
-    <a href="https://blog.inymbus.com/days-sales-outstanding-complete-guide" target="_blank" class="work-card" data-cat="saas">
+    <a href="https://blog.inymbus.com/days-sales-outstanding-complete-guide" target="_blank" rel="noopener noreferrer" class="work-card" data-cat="finance">
       <div class="work-cat">SaaS · iNymbus</div>
+  <p id="workFilterStatus" class="work-filter-status" role="status" aria-live="polite">Showing all 6 projects</p>
       <h4>Days Sales Outstanding: The Complete Guide for Modern AR Teams</h4>
       <p>An educational guide for accounts receivable teams covering Days Sales Outstanding (DSO), how it is calculated, why it changes, and how finance teams can interpret the metric.</p>
       <span class="work-arrow">Read Article →</span>
     </a>
-    <a href="https://blog.inymbus.com/walmart-allowance-complete-supplier-guide" target="_blank" class="work-card" data-cat="saas">
-      <div class="work-cat">SaaS · iNymbus</div>
+    <a href="https://blog.inymbus.com/walmart-allowance-complete-supplier-guide" target="_blank" rel="noopener noreferrer" class="work-card" data-cat="retail">
+      <div class="work-cat">Retail &amp; CPG · iNymbus</div>
       <h4>Walmart Allowance: The Complete Supplier Guide</h4>
       <p>A supplier-focused explanation of Walmart allowances, with practical context for CPG teams reviewing retailer deductions and vendor financial processes.</p>
       <span class="work-arrow">Read Article →</span>
     </a>
-    <a href="https://blog.inymbus.com/payment-reconciliation-software-2025" target="_blank" class="work-card" data-cat="saas">
+    <a href="https://blog.inymbus.com/payment-reconciliation-software-2025" target="_blank" rel="noopener noreferrer" class="work-card" data-cat="finance">
       <div class="work-cat">SaaS · Finance</div>
       <h4>Payment Reconciliation Software: 2025 Buyer's Guide</h4>
       <p>A buyer-oriented overview of payment reconciliation software, explaining its role in matching payments, identifying discrepancies, and supporting finance workflows.</p>
       <span class="work-arrow">Read Article →</span>
     </a>
-    <a href="https://scrapeinsight.com/blog/web-scraping-chrome-extension" target="_blank" class="work-card" data-cat="tech">
+    <a href="https://scrapeinsight.com/blog/web-scraping-chrome-extension" target="_blank" rel="noopener noreferrer" class="work-card" data-cat="tech">
       <div class="work-cat">Tech · ScrapeInsight</div>
       <h4>Web Scraping Chrome Extension: How to Extract Data Directly from Your Browser</h4>
       <p>A practical explanation of browser-based web scraping, including what a Chrome extension can do, common use cases, and considerations when extracting web data.</p>
       <span class="work-arrow">Read Article →</span>
     </a>
-    <a href="https://smart-webtech.com/blog/retail-mobile-app-benefits-costs-value/" target="_blank" class="work-card" data-cat="retail">
+    <a href="https://smart-webtech.com/blog/retail-mobile-app-benefits-costs-value/" target="_blank" rel="noopener noreferrer" class="work-card" data-cat="retail">
       <div class="work-cat">Retail · Smart Webtech</div>
       <h4>Retail Mobile App: Benefits, Costs & ROI for Modern Retailers</h4>
       <p>A retail technology article outlining mobile app benefits, development-cost considerations, and potential business value for retailers.</p>
       <span class="work-arrow">Read Article →</span>
     </a>
-    <a href="https://smart-webtech.com/blog/automated-data-extraction-the-complete-guide/" target="_blank" class="work-card" data-cat="tech">
+    <a href="https://smart-webtech.com/blog/automated-data-extraction-the-complete-guide/" target="_blank" rel="noopener noreferrer" class="work-card" data-cat="tech">
       <div class="work-cat">Tech · Smart Webtech</div>
       <h4>Automated Data Extraction: The Complete Guide</h4>
       <p>A technical overview of automated data extraction, explaining common workflows, tools, business applications, and considerations for selecting an approach.</p>
@@ -2101,20 +2112,32 @@ nav.site-nav{background:rgba(255,255,255,.84)!important;border-bottom:1px solid 
   }
 
   // Portfolio filter
-  function filterWork(cat, btn) {
-    document.querySelectorAll('.tab-btn').forEach(b => {
-      b.classList.remove('active');
-      b.setAttribute('aria-pressed', 'false');
+  window.filterWork = function filterWork(category, button) {
+    const grid = document.getElementById('workGrid');
+    if (!grid) return;
+
+    const cards = Array.from(grid.querySelectorAll('.work-card'));
+    let visibleCount = 0;
+
+    cards.forEach(card => {
+      const isVisible = category === 'all' || card.dataset.cat === category;
+      card.hidden = !isVisible;
+      card.setAttribute('aria-hidden', String(!isVisible));
+      if (isVisible) visibleCount += 1;
     });
-    btn.classList.add('active');
-    btn.setAttribute('aria-pressed', 'true');
-    document.querySelectorAll('.work-card').forEach(card => {
-      if (cat === 'all' || card.dataset.cat === cat) {
-        card.style.display = 'block';
-      } else {
-        card.style.display = 'none';
-      }
+
+    document.querySelectorAll('#work .tab-btn').forEach(tab => {
+      const selected = tab === button;
+      tab.classList.toggle('active', selected);
+      tab.setAttribute('aria-pressed', String(selected));
     });
+
+    const status = document.getElementById('workFilterStatus');
+    if (status) {
+      status.textContent = category === 'all'
+        ? 'Showing all ' + visibleCount + ' projects'
+        : 'Showing ' + visibleCount + ' ' + button.textContent.trim().replace(/\\s+\\d+$/, '') + ' projects';
+    }
   }
 
   // Smooth nav shrink on scroll
