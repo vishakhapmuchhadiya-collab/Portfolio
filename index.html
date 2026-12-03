@@ -1359,6 +1359,128 @@ nav.site-nav{background:rgba(255,255,255,.84)!important;border-bottom:1px solid 
   .approach-card:hover,.creative-card:hover,.btn-primary:hover{transform:none!important}
 }
 </style>
+<style id="hero-workflow-kpi-rearrangement">
+/* Hero now contains only the message and the two primary actions. */
+.hero{gap:1.8rem!important;padding-bottom:5rem!important}
+.hero-text{max-width:960px!important}
+.hero-actions{margin-top:1.7rem!important}
+.hero-workflow,.hero-stats{display:none!important}
+
+/* A dedicated "How I Work" section after About. */
+.workflow-section{
+  position:relative;
+  width:100%;
+  max-width:none!important;
+  padding:5.5rem max(4vw,24px)!important;
+  background:linear-gradient(180deg,#f4f8fc 0%,#fff 100%)!important;
+}
+.workflow-intro{max-width:720px;margin:0 auto 2.5rem;text-align:center}
+.workflow-intro .section-label{color:#3284c7!important}
+.workflow-intro .section-title{margin:.55rem auto .8rem!important;color:#061737!important}
+.workflow-intro>p{color:#607287;font-size:1.04rem;line-height:1.8;max-width:650px;margin:0 auto}
+.workflow-cards{
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:1rem;
+  max-width:1160px;
+  margin:0 auto;
+  position:relative;
+}
+.workflow-card{
+  position:relative;
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  min-height:245px;
+  padding:1.65rem 1.45rem 1.35rem;
+  border:1px solid #dfE9f2;
+  border-radius:18px;
+  background:#fff;
+  box-shadow:0 8px 24px rgba(16,48,82,.045);
+  transition:border-color .22s ease,box-shadow .22s ease,transform .22s ease;
+}
+.workflow-card:hover{
+  border-color:#b7d4e9;
+  box-shadow:0 16px 34px rgba(35,112,174,.12);
+  transform:translateY(-3px);
+}
+.workflow-card-top{width:100%;display:flex;align-items:center;justify-content:space-between;margin-bottom:1.35rem}
+.workflow-number{
+  display:inline-flex;align-items:center;justify-content:center;
+  min-width:38px;height:30px;padding:0 .55rem;
+  border-radius:999px;background:#eaf4fc;color:#287bb8;
+  font-size:.72rem;font-weight:800;letter-spacing:.09em;
+}
+.workflow-mark{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:38px;height:38px;border-radius:12px;
+  background:linear-gradient(145deg,#eaf4fc,#dceefb);
+  color:#287bb8;font-size:1.25rem;font-weight:700;
+}
+.workflow-card h3{font-family:Inter,sans-serif;color:#102b45;font-size:1.16rem;font-weight:800;letter-spacing:-.025em;margin:0 0 .55rem}
+.workflow-card p{font-size:.93rem;line-height:1.75;color:#5c6e81;margin:0 0 1.25rem}
+.workflow-output{
+  display:inline-flex;align-items:center;gap:.4rem;margin-top:auto;
+  padding-top:.8rem;border-top:1px solid #e8eff5;width:100%;
+  color:#377fac;font-size:.72rem;font-weight:750;letter-spacing:.025em;
+}
+.workflow-output:before{content:"";width:6px;height:6px;border-radius:50%;background:#69b7ed;flex:0 0 6px}
+
+/* KPI strip moved from hero to just above Toolkit. */
+.snapshot-section{
+  width:100%;max-width:none!important;margin:0!important;
+  padding:2.4rem max(4vw,24px) 2.8rem!important;
+  background:#fff!important;
+}
+.snapshot-inner{max-width:1160px;margin:0 auto}
+.snapshot-heading{text-align:center;margin-bottom:1.2rem}
+.snapshot-heading .section-label{color:#3284c7!important}
+.snapshot-heading .section-title{font-size:clamp(1.55rem,3vw,2.1rem)!important;color:#061737!important;margin:.35rem auto 0!important}
+.snapshot-grid{
+  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:.8rem;
+}
+.snapshot-card{
+  min-height:110px;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  padding:1.15rem .8rem;border:1px solid #e2eaf2;border-radius:15px;
+  background:linear-gradient(180deg,#fff 0%,#f9fcff 100%);
+  box-shadow:0 6px 20px rgba(16,48,82,.035);
+}
+.snapshot-value{
+  color:#061737;font-family:Inter,sans-serif;font-size:2rem;
+  font-weight:850;line-height:1.1;letter-spacing:-.055em;
+}
+.snapshot-value span{color:#3284c7}
+.snapshot-value small{font-size:.92rem;color:#3284c7;font-weight:800;letter-spacing:0}
+.snapshot-label{
+  margin-top:.45rem;color:#71849a;text-align:center;
+  font-size:.68rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;
+}
+
+/* Keep the How I Work section readable at all screen sizes. */
+@media(max-width:980px){
+  .workflow-cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .workflow-card{min-height:220px}
+}
+@media(max-width:640px){
+  .hero{padding-top:7.3rem!important;padding-bottom:3.5rem!important}
+  .hero-actions{margin-top:1.3rem!important}
+  .workflow-section{padding:4.2rem 1.1rem!important}
+  .workflow-cards{grid-template-columns:1fr!important;gap:.8rem!important}
+  .workflow-card{min-height:0;padding:1.25rem!important}
+  .workflow-card-top{margin-bottom:.85rem}
+  .workflow-card p{margin-bottom:.9rem}
+  .snapshot-section{padding:2rem 1.1rem 2.2rem!important}
+  .snapshot-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:.65rem}
+  .snapshot-card{min-height:98px;padding:.9rem .55rem}
+  .snapshot-value{font-size:1.75rem}
+  .snapshot-label{font-size:.62rem;line-height:1.4}
+}
+@media(prefers-reduced-motion:reduce){
+  .workflow-card{transition:none!important}
+  .workflow-card:hover{transform:none!important}
+}
+</style>
 </head>
 <body>
 
@@ -1370,6 +1492,7 @@ nav.site-nav{background:rgba(255,255,255,.84)!important;border-bottom:1px solid 
     <button class="nav-toggle" id="navToggle" type="button" aria-label="Open navigation menu" aria-controls="navLinks" aria-expanded="false"><span></span><span></span><span></span></button>
     <ul class="nav-links" id="navLinks">
       <li><a href="#about">About</a></li>
+      <li><a href="#how-i-work">How I Work</a></li>
       <li><a href="#search-approach">Approach</a></li>
       <li><a href="#services">Services</a></li>
       <li><a href="#work">SEO Work</a></li>
@@ -1389,27 +1512,6 @@ nav.site-nav{background:rgba(255,255,255,.84)!important;border-bottom:1px solid 
       <a href="#work" class="btn-primary">Explore My Work</a>
       <a href="#contact" class="btn-outline">Let's Connect</a>
     </div>
-    <div class="hero-workflow" aria-label="My SEO content workflow">
-      <div class="workflow-heading">
-        <span class="workflow-label">HOW I WORK</span>
-        <span class="workflow-caption"><i></i> Research-led process</span>
-      </div>
-      <div class="workflow-steps">
-        <div class="workflow-step"><span class="workflow-number">01</span><strong>Research</strong><small>Audience &amp; keywords</small></div>
-        <span class="workflow-connector" aria-hidden="true">→</span>
-        <div class="workflow-step"><span class="workflow-number">02</span><strong>Plan</strong><small>Intent &amp; structure</small></div>
-        <span class="workflow-connector" aria-hidden="true">→</span>
-        <div class="workflow-step"><span class="workflow-number">03</span><strong>Create</strong><small>Useful content</small></div>
-        <span class="workflow-connector" aria-hidden="true">→</span>
-        <div class="workflow-step"><span class="workflow-number">04</span><strong>Optimize</strong><small>Review &amp; refine</small></div>
-      </div>
-    </div>
-  </div>
-  <div class="hero-stats" aria-label="Professional experience at a glance">
-    <div class="stat-box"><div class="stat-num">30<span style="font-size:1.2rem;color:var(--accent)">+</span></div><div class="stat-label">Articles Created</div></div>
-    <div class="stat-box"><div class="stat-num">1–2<span style="font-size:1.2rem;color:var(--accent)"> yrs</span></div><div class="stat-label">Professional Experience</div></div>
-    <div class="stat-box"><div class="stat-num">5</div><div class="stat-label">Industry Areas</div></div>
-    <div class="stat-box"><div class="stat-num">2</div><div class="stat-label">Core Disciplines</div></div>
   </div>
 </section>
 
@@ -1439,6 +1541,42 @@ nav.site-nav{background:rgba(255,255,255,.84)!important;border-bottom:1px solid 
     </div>
   </div>
 </section>
+
+<section class="workflow-section" id="how-i-work">
+  <div class="workflow-intro fade-up">
+    <div class="section-label">How I Work</div>
+    <h2 class="section-title">My SEO Workflow</h2>
+    <p>A clear, research-led process that takes content from the first question to thoughtful optimization.</p>
+  </div>
+  <div class="workflow-cards fade-up">
+    <article class="workflow-card">
+      <div class="workflow-card-top"><span class="workflow-number">01</span><span class="workflow-mark">⌕</span></div>
+      <h3>Research</h3>
+      <p>Understand the audience, search demand, competitors, and the questions worth answering.</p>
+      <span class="workflow-output">Audience &amp; keyword insights</span>
+    </article>
+    <article class="workflow-card">
+      <div class="workflow-card-top"><span class="workflow-number">02</span><span class="workflow-mark">⌑</span></div>
+      <h3>Plan</h3>
+      <p>Map search intent, organize topics, and build a useful outline before writing begins.</p>
+      <span class="workflow-output">Intent &amp; content structure</span>
+    </article>
+    <article class="workflow-card">
+      <div class="workflow-card-top"><span class="workflow-number">03</span><span class="workflow-mark">✎</span></div>
+      <h3>Create</h3>
+      <p>Write clear, helpful content with meaningful examples, headings, and internal links.</p>
+      <span class="workflow-output">Reader-focused content</span>
+    </article>
+    <article class="workflow-card">
+      <div class="workflow-card-top"><span class="workflow-number">04</span><span class="workflow-mark">↗</span></div>
+      <h3>Optimize</h3>
+      <p>Review on-page elements and performance, then refine content as audience needs evolve.</p>
+      <span class="workflow-output">Review &amp; improvement</span>
+    </article>
+  </div>
+</section>
+
+
 
 <section class="search-approach" id="search-approach">
   <div class="section-label fade-up">My Search Approach</div>
@@ -1507,6 +1645,21 @@ nav.site-nav{background:rgba(255,255,255,.84)!important;border-bottom:1px solid 
         <li>Technical concepts explained for business readers</li>
         <li>Research-led writing and editorial review</li>
       </ul>
+    </div>
+  </div>
+</section>
+
+<section class="snapshot-section" id="experience-snapshot" aria-label="SEO experience at a glance">
+  <div class="snapshot-inner">
+    <div class="snapshot-heading">
+      <span class="section-label">At a Glance</span>
+      <h2 class="section-title">SEO Experience</h2>
+    </div>
+    <div class="snapshot-grid">
+      <div class="snapshot-card"><span class="snapshot-value">30<span>+</span></span><span class="snapshot-label">Articles Created</span></div>
+      <div class="snapshot-card"><span class="snapshot-value">1–2 <small>yrs</small></span><span class="snapshot-label">Professional Experience</span></div>
+      <div class="snapshot-card"><span class="snapshot-value">5</span><span class="snapshot-label">Industry Areas</span></div>
+      <div class="snapshot-card"><span class="snapshot-value">2</span><span class="snapshot-label">Core Disciplines</span></div>
     </div>
   </div>
 </section>
