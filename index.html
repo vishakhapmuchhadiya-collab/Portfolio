@@ -1781,7 +1781,7 @@ nav.site-nav{background:rgba(255,255,255,.84)!important;border-bottom:1px solid 
       <span class="work-arrow">View eBook →</span>
     </a>
   </div>
-  <p id="workFilterStatus" class="work-filter-status" role="status" aria-live="polite">Showing all 7 projects</p>
+
 
 
 </section>
@@ -2144,12 +2144,6 @@ nav.site-nav{background:rgba(255,255,255,.84)!important;border-bottom:1px solid 
       tab.setAttribute('aria-pressed', String(selected));
     });
 
-    const status = document.getElementById('workFilterStatus');
-    if (status) {
-      status.textContent = category === 'all'
-        ? 'Showing all ' + visibleCount + ' projects'
-        : 'Showing ' + visibleCount + ' ' + (button.dataset.filterLabel || button.textContent.trim()) + ' projects';
-    }
   }
 
   // Smooth nav shrink on scroll
