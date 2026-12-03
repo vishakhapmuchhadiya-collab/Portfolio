@@ -1506,6 +1506,18 @@ nav.site-nav{background:rgba(255,255,255,.84)!important;border-bottom:1px solid 
 #tools .tool-pill:focus-visible .tool-fallback[hidden]{display:none!important}
 #tools .tool-pill img[hidden]+.tool-fallback{display:inline-flex!important}
 </style>
+<style id="wide-ebook-project-card">
+/* Use the two open desktop columns for the final eBook card. */
+#work .work-card-wide{
+  grid-column:span 2!important;
+  width:100%;
+}
+@media(max-width:720px){
+  #work .work-card-wide{
+    grid-column:1 / -1!important;
+  }
+}
+</style>
 </head>
 <body>
 
@@ -1762,7 +1774,7 @@ nav.site-nav{background:rgba(255,255,255,.84)!important;border-bottom:1px solid 
       <p>A guide to automated data extraction covering how it works, key technologies, business use cases, and how organizations can plan an implementation.</p>
       <span class="work-arrow">Read Article →</span>
     </a>
-    <a href="https://www.inymbus.com/automate-ups-and-fedex-freight-claims-ebook" target="_blank" rel="noopener noreferrer" class="work-card" data-cat="finance">
+    <a href="https://www.inymbus.com/automate-ups-and-fedex-freight-claims-ebook" target="_blank" rel="noopener noreferrer" class="work-card work-card-wide" data-cat="finance">
       <div class="work-cat">eBook · iNymbus</div>
       <h4>How to Automate Shipping Carrier Freight Claims Processing</h4>
       <p>An iNymbus eBook about automating UPS and FedEx shipping-carrier claims, covering manual processing challenges and how robotic process automation can support claim workflows.</p>
